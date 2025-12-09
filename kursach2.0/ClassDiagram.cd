@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="HomeFilmLibrary">
+    <Position X="30.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AggAAAAKAgCAAAEAAEABAIAAQAgAAAAAAADYAAAAAAA=</HashCode>
+      <FileName>FilmLibrary.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MediaContent" Collapsed="true">
+    <Position X="25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAIAQAEQIEEAABAAAAAIAQAQAAgAAAAgAAQAAAA=</HashCode>
+      <FileName>MediaContent.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Film" Collapsed="true">
+    <Position X="25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAAAAAAAgACBAAAAgAAQAABAACAAAgAAAAAAA=</HashCode>
+      <FileName>MediaContent.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DramaFilm" Collapsed="true">
+    <Position X="21.75" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAQABACgBAAAAAAAQAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>MediaContent.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ComedyFilm" Collapsed="true">
+    <Position X="26.25" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAABgAAAAAAQAAAQABAAAAAAACACA=</HashCode>
+      <FileName>MediaContent.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SciFiFilm" Collapsed="true">
+    <Position X="28.5" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAAAAECAAABABAAAAAAAQAAAAAAAAAAgAAAAAA=</HashCode>
+      <FileName>MediaContent.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ActionFilm" Collapsed="true">
+    <Position X="24" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAAAIAAAAABAAAAAAAQAAAAAAAAAAAAgAAAQ=</HashCode>
+      <FileName>MediaContent.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Queue&lt;T&gt;" Collapsed="true">
+    <Position X="33.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEQAAAACgDAAAAAACIAAQAAUUAAAAAAACAAgAAAAQgA=</HashCode>
+      <FileName>Queue.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="SortMode" Collapsed="true">
+    <Position X="34" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAQAAAAAAAACAAABEAAAAAAAAEAAAAAAAAAA=</HashCode>
+      <FileName>Queue.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
